@@ -1,19 +1,15 @@
-# My Project
+# ALX Vagrant Zero Day
 
-This project is a demonstration of creating a README file using the command-line editor `Emacs`.
+Early ALX setup repository practicing Vagrant-based Linux environments and foundational Git commands.
 
-## What does it do?
+## Structure
 
-This project serves as an example to showcase the basic functionality of a README file in a project repository.
+- `0x00-vagrant/`
 
-## How to use it?
+## Stack
 
-This project does not have any functionality to be used, it is just a demonstration of how to create and write in a README file.
+Vagrant, Linux, Git
 
-## Contributing
+---
 
-Contributions are welcome to improve this demonstration project. Feel free to submit a pull request.
-
-## License
-
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+Maintained by [Abdelrahman Bahaa](https://github.com/sweetpotatoX) · [Portfolio](https://abdelrahmanbahaa.me) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-bhaa)
